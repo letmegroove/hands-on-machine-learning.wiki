@@ -45,5 +45,5 @@ Association rule learning(연관규칙학습) . Apriori . Eclat
 # Overfitting vs Underfitting
 ## Overfitting
 - 모델이 너무 복잡 / 과도한 일반화의 오류 => 파라메터를 줄이거나 훈련데이터 noise를 제거하거나 하이퍼파라메터 늘림
-##Underfitting
+## Underfitting
 - 모델이 너무 단순 => 파라메터를 늘리고 더 좋은 특성을 제공하거나 하이퍼파라메터 줄임
