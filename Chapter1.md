@@ -41,4 +41,9 @@ Association rule learning(연관규칙학습) . Apriori . Eclat
 
 - 샘플로부터 일반화시키기 위한 모델을 만들어 예측
 => 위 두 학습들에 대한 Sample
- 
+
+# Overfitting vs Underfitting
+## Overfitting
+- 모델이 너무 복잡 / 과도한 일반화의 오류 => 파라메터를 줄이거나 훈련데이터 noise를 제거하거나 하이퍼파라메터 늘림
+##Underfitting
+- 모델이 너무 단순 => 파라메터를 늘리고 더 좋은 특성을 제공하거나 하이퍼파라메터 줄임
